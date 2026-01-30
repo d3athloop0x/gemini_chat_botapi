@@ -1,0 +1,6 @@
+- [x] Modify script.js to connect front end to API
+  - [x] Add conversation history array
+  - [x] Update form submit handler to send POST request to /api/chat
+  - [x] Handle API response and append bot message
+  - [x] Add error handling for API failures
+- [x] Test the connection (run server and open front end)
